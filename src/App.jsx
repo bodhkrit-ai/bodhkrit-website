@@ -9,7 +9,7 @@ import logo from './assets/logo.png'
 
 // ── Edit these ──────────────────────────────────────────────────────────────
 const PRODUCT = 'Bodhkrit AI'
-const CONTACT_EMAIL = 'you@example.com' // where "Request early access" sends people
+const CONTACT_EMAIL = 'devbox8434@gmail.com' // where "Request early access" sends people
 // ────────────────────────────────────────────────────────────────────────────
 
 const MAILTO = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(`${PRODUCT}: early access`)}`
