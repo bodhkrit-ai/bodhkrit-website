@@ -1,0 +1,31 @@
+/* Ontology graph (SVG) */
+.og-wrap { overflow-x: auto; border: 1px solid var(--line-strong); background: var(--surface); }
+.og { display: block; min-width: 760px; width: 100%; height: auto; }
+.og-edge { fill: none; stroke: var(--line-strong); stroke-width: 1; }
+.og-edge.hit { stroke: var(--accent); stroke-width: 2; }
+.og-node { cursor: pointer; }
+.og-node rect { fill: var(--canvas); stroke: var(--line-strong); }
+.og-node text { fill: var(--ink); font: 400 12px var(--font-mono); }
+.og-node:hover rect, .og-node:focus-visible rect { stroke: var(--accent); }
+.og-node:focus-visible { outline: none; }
+.og-node.hit rect { fill: var(--accent-soft); stroke: var(--accent); }
+.og-node.root rect { fill: var(--accent); stroke: var(--accent); }
+.og-node.root text { fill: #fff; }
+[data-theme='dark'] .og-node.root text { fill: #101116; }
+.og-track { fill: var(--ink-3); }
+.og-track.hit { fill: var(--accent); }
+.og-link { stroke: var(--line-strong); stroke-width: 1; }
+.og-link.hit { stroke: var(--accent); }
+
+.legend { display: flex; flex-wrap: wrap; gap: 16px; font: 400 12px var(--font-mono); color: var(--ink-2); }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.legend i { width: 11px; height: 11px; border: 1px solid var(--line-strong); background: var(--canvas); }
+.legend i.root { background: var(--accent); border-color: var(--accent); }
+.legend i.hit { background: var(--accent-soft); border-color: var(--accent); }
+.legend i.track { background: var(--ink-3); border: 0; }
+
+/* Match path: Detection -> Track -> Class -> Class */
+.path { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.path-rel { font: 400 11px var(--font-mono); letter-spacing: 0.04em; color: var(--ink-3); }
+.schema { display: grid; gap: 6px; font: 400 13px/1.6 var(--font-mono); color: var(--ink-2); }
+.schema b { font-weight: 500; color: var(--accent); }

@@ -1,0 +1,44 @@
+/* Design tokens. Change these to rebrand the whole kit. */
+:root {
+  --font-sans: 'Geist Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'Geist Mono Variable', ui-monospace, Menlo, monospace;
+
+  --canvas: #f2f2f0;          /* page background */
+  --surface: #fbfbfa;         /* panels, inputs */
+  --ink: #2e3142;             /* text: dark slate, never pure black */
+  --ink-2: rgba(46, 49, 66, 0.66);   /* muted text */
+  --ink-3: rgba(46, 49, 66, 0.42);   /* labels, placeholders */
+  --line: rgba(60, 64, 90, 0.18);    /* hairlines */
+  --line-strong: rgba(60, 64, 90, 0.34);
+
+  --accent: #2f5bea;          /* brand accent: headings, links, meters */
+  --accent-soft: rgba(47, 91, 234, 0.12);
+  --btn: #262838;             /* primary button fill */
+  --btn-ink: #f4f4f7;
+
+  --ok: #2f8f55;
+  --warn: #b07a1e;
+  --bad: #c9403c;
+
+  --code-bg: #262838;
+  --code-ink: #e8e8f0;
+
+  --radius: 3px;              /* nearly square on purpose */
+  --gutter: 32px;
+  --page: 1120px;
+}
+
+[data-theme='dark'] {
+  --canvas: #17181f;
+  --surface: #1e2029;
+  --ink: #ececf2;
+  --ink-2: rgba(236, 236, 242, 0.66);
+  --ink-3: rgba(236, 236, 242, 0.42);
+  --line: rgba(200, 204, 230, 0.14);
+  --line-strong: rgba(200, 204, 230, 0.3);
+  --accent: #7d9bff;
+  --accent-soft: rgba(125, 155, 255, 0.16);
+  --btn: #ececf2;
+  --btn-ink: #17181f;
+  --code-bg: #101116;
+}
